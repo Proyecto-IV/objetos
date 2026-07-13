@@ -31,4 +31,4 @@
     }
 
     // Autoplay cada 5 segundos (opcional, quitar si no lo quieres)
-    setInterval(() => moverCarrusel(1), 5000);
+    // setInterval(() => moverCarrusel(1), 5000);
